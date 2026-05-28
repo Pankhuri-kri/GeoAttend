@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "695728557654",
+    "project_id": "geopunch-47b74",
+    "storage_bucket": "geopunch-47b74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695728557654:android:49925b598413af4ecab5f7",
+        "android_client_info": {
+          "package_name": "com.example.geoattend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMHWlsOZe4eYhH0gsOOAx_pmYvyJjayMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695728557654:android:b11641a72795790acab5f7",
+        "android_client_info": {
+          "package_name": "com.geopunch.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMHWlsOZe4eYhH0gsOOAx_pmYvyJjayMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
